@@ -80,8 +80,8 @@ Created Pivot Tables for:
 ---
 
 ### 🔗 Project Resources
-- **Google Sheet (Cleaned Data)**: [View Sheet](https://docs.google.com/spreadsheets/d/1oHjkaVxN5c1uJXwd8wxFAVnY8evV6NBPRQtY2V7FdDk/edit?usp=sharing)
-- **Looker Studio Dashboard**: [View Dashboard](https://lookerstudio.google.com/s/jt4QfUZFD3U)
+- **Google Sheet (Cleaned Data)**: [![View Sheet](https://img.shields.io/badge/Google%20Sheet-View-green?style=for-the-badge&logo=google-sheets)](https://docs.google.com/spreadsheets/d/1oHjkaVxN5c1uJXwd8wxFAVnY8evV6NBPRQtY2V7FdDk/edit?usp=sharing)
+- **Looker Studio Dashboard**: [![Dashboard](https://img.shields.io/badge/Looker%20Studio-View-blue?style=for-the-badge&logo=google)](https://lookerstudio.google.com/s/jt4QfUZFD3U)
 
 ---
 
